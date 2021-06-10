@@ -11,7 +11,7 @@ Diese Dokumentation ist zurzeit noch im Aufbau, schauen Sie gerne öfter rein al
 Hier finden sich Informationen zu folgenden Themen:
 
 - [Motivation und Hintergrund von Mail Receptionist](Motivation_und_Hintergrund)
-- [Installation und Setup](Installation und Setup)
+- [Installation und Setup](Installation_und_Setup)
 - Konfiguration
 - Ausführen von Mail Receptionist
 
