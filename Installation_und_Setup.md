@@ -3,7 +3,7 @@
 Im [README](https://github.com/repodiac/Mail_Receptionist/blob/main/README.md) wird unter dem Punkt [In 3 Schritten zu Installation und Start (Linux/Windows)](https://github.com/repodiac/Mail_Receptionist/blob/main/README.md#in-3-schritten-zu-installation-und-start-linuxwindows) die 
 eher technische Installation inkl. Download verschiedener Komponenten erläutert.
 
-Dies ist **nur für technisch versierte Nutzer** interessant. Zurzeit ist es auch die **einzige Möglichkeit, Mail Receptionist unter (Li|U)nix Betriebssystemen auszuführen**.
+Dies ist **nur für technisch versierte Nutzer** interessant. Zurzeit ist es auch die **einzige Möglichkeit, Mail Receptionist unter Linux/Unix Betriebssystemen auszuführen**.
 
 ## Windows
 
