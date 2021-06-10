@@ -1,6 +1,6 @@
 # Motivation und Hintergrund
 
-Mit der kürzlichen Freigabe der Impfpriorisierung sehen sich (Haus-)Ärzte einer wachsenden Flut von eMail- oder Telefonanfragen von Patienten, die sich gegen COVID-19 ("Corona") impfen lassen möchten, ausgesetzt. Im Allgemeinen besitzen Hausarzt-Praxen nicht das technische Know-How, um hier mit bestehenden IT-Tools selbst effektive Prozesse aufzusetzen.
+Mit der kürzlich erfolgten Freigabe der Impfpriorisierung sehen sich (Haus-)Ärzte einer wachsenden Flut von eMail- oder Telefonanfragen von Patienten, die sich gegen COVID-19 ("Corona") impfen lassen möchten, ausgesetzt. Im Allgemeinen besitzen Hausarzt-Praxen nicht das technische Know-How, um hier mit bestehenden IT-Tools selbst effektive Prozesse aufzusetzen.
 
 Desweiteren muss weiterhin jede Mail manuell geprüft werden, ob diese ggf. eine Impfanfrage enthält und ein Patient sich z.B. auf eine Warteliste setzen lassen möchte. Teilweise berichten Ärzte, dass Patienten für normale Sprechstunden oder medizinische Belange nicht mehr durchdringen bei Telefon- oder eMail-Anfragen.
 
