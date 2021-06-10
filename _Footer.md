@@ -1,1 +1,1 @@
-[Zurück zur Startseite[(https://github.com/repodiac/Mail_Receptionist/wiki/Startseite) | [Nächster Abschnitt](https://github.com/repodiac/Mail_Receptionist/wiki/Installation_und_Setup)
+[Zurück zur Startseite](https://github.com/repodiac/Mail_Receptionist/wiki/Startseite) | [Nächster Abschnitt](https://github.com/repodiac/Mail_Receptionist/wiki/Installation_und_Setup)
