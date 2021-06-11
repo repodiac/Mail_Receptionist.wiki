@@ -6,4 +6,6 @@ Desweiteren muss weiterhin jede Mail manuell geprüft werden, ob diese ggf. eine
 
 Aus eigener Erfahrung weiß ich, dass hier derzeit ein Problem besteht, bei dem ich gerne helfen möchte. Aus meiner Sicht kann mittels moderner Machine Learning-Methoden ("KI" oder auf Englisch "AI") hier eine Lösung des Problems angeboten werden, die dem Arzt oder Praxisteam wieder mehr Zeit für die "wichtigen Dinge" in der Patientenversorgung lässt. Das ist das Programm Mail Receptionist.
 
+## Feedback
+
 Ich freue mich jederzeit über Fragen oder Anregungen bzw. Feedback, entweder per [Issues](https://github.com/repodiac/Mail_Receptionist/issues) oder per Mail an mail-receptionist@web.de
