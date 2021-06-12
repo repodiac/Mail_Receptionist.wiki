@@ -8,13 +8,21 @@ Die Nutzung von Mail Receptionist ist denkbar einfach - es gibt zwei Schritte zu
 
 Wie bereits im Abschnitt [Konfiguration](Konfiguration) im Detail erläutert, muss minimal der IMAP-Server, der SMTP-Server und der eMail-Accounnt (d.h. die verwendete eMail-Adresse) angegben werden. Alle anderen Einstellungen können mit den Default-Einstellungen übernommen werden erstmal und immer noch nachträglich angepasst werden, wenn notwendig.
 
-Was allerdings ebenfalls **geändert werden sollte**, ist der Antworttext, der jedem Absender automatisch gesendet wird
+Was allerdings ebenfalls **geändert werden sollte**, ist der Antworttext, der jedem Absender automatisch gesendet wird. Dazu auf den Button "Einstellungen..." klicken und am unteren Rand des sich öffnenden Dialogs dann auf den Button `Antwort-Mail (Auto-Response) konfigurieren...` als nächstes klicken.
+
+Es ist per default ein Text als Beispiel vorgegeben - dieser sollte jedoch nicht so übernommen werden, da z.B. der Praxisname, die Telefonnr. oder die Signatur allgemein fehlen. Hier können beliebige Texte eingefügt oder geschrieben werden - je nachdem was die "Standardantwort" der Praxis bei COVID-19 Impfanfragen zurzeit ist.
 
 ## 2. Positive und negative Beispiele definieren
 
+Im zweiten Schritt sollten noch positive und - wenn möglich - negative Beispiele festgelegt werden, die der "KI" als Vergleichsmöglichkeit für COVID-19 Impfanfragen (positives Beispiel) oder keine Impfanfrage (negatives Beispiel) dienen sollen.
+
+Dazu bietet es sich an eine "repräsentative" Auswahl von 10-20 eMails von PatientInnen als positive Beispiele auszuwählen und in den festgelegten Ordner zu kopieren. Falls gute negative Beispiele existieren (siehe Erklärung im Abschnitt [Konfiguration](Konfiguration), sollten diese analog in den festgelegten Ordner für negative Beispiele kopiert werden. Auch hier reicht eine kleinere Anzahl vollkommen aus.
+
+**WICHTIG**: Es muss darauf geachtet werden, dass keine falsch-positiven oder falsch-negativen Beispiele in die entsprechenden Ordner kopiert werden - dies würde dazu führen, dass die "KI" systematisch falsche Klassifikationen hervorbringt! 
+
 ## 3. Analyse durchführen (Start)
 
-Sind alle Einstellungen sowei Beispiele vorgenommen und ausgewählt, kann die Analyse gestartet werden. Dies geschieht durch einfachen Klick auf Button `Analyse starten`. Die Analyse kann jederzeit durch Klick auf den gleichen Button (dann mit Label `Analyse STOPPEN`) angehalten werden.
+Sind alle Einstellungen sowie Beispiele vorgenommen und ausgewählt, kann die Analyse gestartet werden. Dies geschieht durch einfachen Klick auf Button `Analyse starten`. Die Analyse kann jederzeit durch Klick auf den gleichen Button (dann mit Label `Analyse STOPPEN`) angehalten werden.
 
 Generell ist es so angedacht, dass z.B. morgens oder bei Start des Rechners das Program gestartet wird - und dann bis zum Herunterfahren des Rechners fortlaufend im Hintergrund läuft! Es ist also nicht so konzipiert, dass mehrmals gestartet und gestoppt wird (auch wenn das natürlich möglich ist). Der Vorteil von Mail Receptionist ist ja gerade, dass das Praxisteam oder der Arzt möglichst nicht mehr mit Beantwortung und/oder Sichtung der Mails sich beschäftigen muss, sondern sich anderen Aufgaben widmen kann - Mail Receptionist werkelt die ganze Zeit im Hintergrund lautlos.
 
