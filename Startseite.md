@@ -18,4 +18,4 @@ Hier finden sich Informationen zu folgenden Themen:
 Anhang
 * [Technologie und Funktionsweise](Technologie_und_Funktionsweise)
 * [Datenschutz](Datenschutz)
-* [Rechtliches](Rechtliches)
+* [Rechtliches (Haftungsausschluss)](Rechtliches)
