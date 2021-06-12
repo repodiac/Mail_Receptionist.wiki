@@ -22,7 +22,7 @@ Dazu bietet es sich an eine "repräsentative" Auswahl von 10-20 eMails von Patie
 
 Unabhängig von den eigenen Beispielen, die der Nutzer festlegt, existiert ein eingebautes, mitgeliefertes Modell für sowohl positive wie negative Beispiele, die als "Start-Konfiguration" oder Unterstützung der eigenen Beispiele dienen kann (siehe wieder [Konfiguration](Konfiguration)). Die dort festgelegten Daten beruhen auf "künstlichen" Anfragen, d.h. keine echten eMails wurden verwendet. Dies hat bei der Entwicklung von Mail Receptionist gut funktioniert, könnte allerdings nur bedingt "praxistauglich" sein ggf. Also am besten ein paar Testläufe mit und ohne eingebautes Modell durchführen und das Ergebnis vergleichen! Das eingebaute Modell kann über den Einstellungs-Dialog jederzeit ab- oder hinzugewählt werden.
 
-## 3. Analyse durchführen (Start)
+## 3. Analyse durchführen (Start und Stop)
 
 Sind alle Einstellungen sowie Beispiele vorgenommen und ausgewählt, kann die Analyse gestartet werden. Dies geschieht durch einfachen Klick auf Button `Analyse starten`. Die Analyse kann jederzeit durch Klick auf den gleichen Button (dann mit Label `Analyse STOPPEN`) angehalten werden.
 
