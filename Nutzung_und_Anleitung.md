@@ -8,7 +8,7 @@ Die Nutzung von Mail Receptionist ist denkbar einfach - es gibt zwei Schritte zu
 
 Wie bereits im Abschnitt [Konfiguration](Konfiguration) im Detail erläutert, muss minimal der IMAP-Server, der SMTP-Server und der eMail-Accounnt (d.h. die verwendete eMail-Adresse) angegeben werden. Alle anderen Einstellungen können mit den Default-Einstellungen übernommen werden erstmal und immer noch nachträglich angepasst werden, wenn notwendig.
 
-Was allerdings ebenfalls **geändert werden sollte**, ist der Antworttext, der jedem Absender automatisch gesendet wird. Dazu auf den Button "Einstellungen..." klicken und am unteren Rand des sich öffnenden Dialogs dann auf den Button `Antwort-Mail (Auto-Response) konfigurieren...` als nächstes klicken.
+Was allerdings ebenfalls **geändert werden sollte**, ist der Antworttext, der jedem Absender automatisch gesendet wird. Dazu auf den Button `Einstellungen...` klicken und am unteren Rand des sich öffnenden Dialogs dann auf den Button `Antwort-Mail (Auto-Response) konfigurieren...` als nächstes klicken.
 
 Es ist per default ein Text als Beispiel vorgegeben - dieser sollte jedoch nicht so übernommen werden, da z.B. der Praxisname, die Telefonnr. oder die Signatur allgemein fehlen. Hier können beliebige Texte eingefügt oder geschrieben werden - je nachdem was die "Standardantwort" der Praxis bei COVID-19 Impfanfragen zurzeit ist.
 
@@ -16,9 +16,11 @@ Es ist per default ein Text als Beispiel vorgegeben - dieser sollte jedoch nicht
 
 Im zweiten Schritt sollten noch positive und - wenn möglich - negative Beispiele festgelegt werden, die der "KI" als Vergleichsmöglichkeit für COVID-19 Impfanfragen (positives Beispiel) oder keine Impfanfrage (negatives Beispiel) dienen sollen.
 
-Dazu bietet es sich an eine "repräsentative" Auswahl von 10-20 eMails von PatientInnen als positive Beispiele auszuwählen und in den festgelegten Ordner zu kopieren. Falls gute negative Beispiele existieren (siehe Erklärung im Abschnitt [Konfiguration](Konfiguration), sollten diese analog in den festgelegten Ordner für negative Beispiele kopiert werden. Auch hier reicht eine kleinere Anzahl vollkommen aus.
+Dazu bietet es sich an eine "repräsentative" Auswahl von 10-20 eMails von PatientInnen als positive Beispiele auszuwählen und in den festgelegten Ordner zu kopieren. Falls gute negative Beispiele existieren (siehe Erklärung im Abschnitt [Konfiguration](Konfiguration)), sollten diese analog in den festgelegten Ordner für negative Beispiele kopiert werden. Auch hier reicht eine kleinere Anzahl vollkommen aus.
 
-**WICHTIG**: Es muss darauf geachtet werden, dass keine falsch-positiven oder falsch-negativen Beispiele in die entsprechenden Ordner kopiert werden - dies würde dazu führen, dass die "KI" systematisch falsche Klassifikationen hervorbringt! 
+**WICHTIG**: Es muss darauf geachtet werden, dass keine falsch-positiven oder falsch-negativen Beispiele in die entsprechenden Ordner kopiert werden - dies würde dazu führen, dass die "KI" systematisch falsche Klassifikationen hervorbringt!
+
+Unabhängig von den eigenen Beispielen, die der Nutzer festlegt, existiert ein eingebautes, mitgeliefertes Modell für sowohl positive wie negative Beispiele, die als "Start-Konfiguration" oder Unterstützung der eigenen Beispiele dienen kann (siehe wieder [Konfiguration](Konfiguration)). Die dort festgelegten Daten beruhen auf "künstlichen" Anfragen, d.h. keine echten eMails wurden verwendet. Dies hat bei der Entwicklung von Mail Receptionist gut funktioniert, könnte allerdings nur bedingt "praxistauglich" sein ggf. Also am besten ein paar Testläufe mit und ohne eingebautes Modell durchführen und das Ergebnis vergleichen! Das eingebaute Modell kann über den Einstellungs-Dialog jederzeit ab- oder hinzugewählt werden.
 
 ## 3. Analyse durchführen (Start)
 
@@ -30,7 +32,7 @@ Bei Klick auf `Analyse starten` muss jeweils das eMail-Passwort neu eingegeben w
 
 ### Funktionsweise und Ablauf
 
-Im Anhang [Technologie](technologie_und_Funktionsweise) wird genauer auf die verwendete Technologie und Funktionsweise eingegangen. Vereinfacht formuliert, wird jedoch folgendes bei jeder Iteration durchgeführt (abhängig vom eingestellten Zeitintervall in den Einstellungen):
+Im Anhang [Technologie](technologie_und_Funktionsweise) wird genauer auf die verwendete Technologie und Funktionsweise eingegangen. Es wird jedoch, vereinfacht formuliert, folgendes bei jeder Iteration durchgeführt (abhängig vom eingestellten Zeitintervall in den Einstellungen):
 
 1. Mail Receptionist verbindet sich mit dem eMail-Account (über IMAP)
 2. Es überprüft, ob im eingestellten eMail-Ordner neue (UNSEEN) Mail vorliegen; wenn nicht, endet die Iteration, siehe 11.
