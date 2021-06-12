@@ -11,7 +11,7 @@ Im folgenden werden alle Einstellungen aus dem Dialog "Einstellungen" im Detail 
 
 ### imap server
 
-Hier die Adresse des IMAP-Servers für den eMail-Empfang angeben. Typischerweise unterstützen alle eMail-Anbieter heutzutage das Format IMAP. Ein weiteres Format, jedoch hier nicht unterstützt, ist POP3.
+Hier wird die Adresse des IMAP-Servers für den eMail-Empfang angegeben. Typischerweise unterstützen alle eMail-Anbieter heutzutage das Format IMAP. Ein weiteres Format, jedoch hier nicht unterstützt, ist POP3.
 
 ### imap port
 
