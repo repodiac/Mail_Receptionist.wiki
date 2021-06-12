@@ -59,9 +59,9 @@ Hier wird der IMAP-Ordner angegeben, in den positiv klassifizierte eMail einsort
 
 ### filter tag
 
-Entweder `filered folder` oder ``filter tag` muss angegeben werden - beide zusammen sind natürlich auch möglich.
+Entweder `filered folder` oder `filter tag` muss angegeben werden - beide zusammen sind natürlich auch möglich.
 
-Der Text stellt das Präfix dar, das vor jeder Betreffzeile einer positiv klassifiziert eMail eingefügt wird, ähnlich einem SPAM-Filter. D.h. bspw. wenn der Text `COVID-19 Impfanfrage` heißt, wird der beispielhafte Betreff einer eMail `Impfen?`, die als COVID-19 Impfanfrage von Mail Receptionist erkannt wurde, in `[COVID-19 Impfanfrage] Impfen?` geändert.
+Der Text stellt das Präfix dar, das vor jeder Betreffzeile einer positiv klassifizierten eMail eingefügt wird, ähnlich einem SPAM-Filter. D.h. bspw. wenn der Text `COVID-19 Impfanfrage` heißt, wird der beispielhafte Betreff einer eMail `Impfen?`, die als COVID-19 Impfanfrage von Mail Receptionist erkannt wurde, in `[COVID-19 Impfanfrage] Impfen?` geändert.
 
 ### use built-in model
 
