@@ -53,9 +53,9 @@ Diese Option ist optional, im Gegensatz zu den positiven Beispielen, welche verp
 
 ### filtered folder
 
-Entweder `filered folder` oder ``filter tag` muss angegeben werden - beide zusammen sind natürlich auch möglich.
+Entweder `filered folder` oder `filter tag` muss angegeben werden - beide zusammen sind natürlich auch möglich.
 
-Hier wird der IMAP-Ordner angegeben, in den positiv klassifizierte eMail einsortiert (d.h. verschoben) werden.
+Hier wird der IMAP-Ordner angegeben, in den positiv klassifizierte eMails einsortiert (d.h. verschoben) werden.
 
 ### filter tag
 
