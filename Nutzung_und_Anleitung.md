@@ -6,7 +6,7 @@ Die Nutzung von Mail Receptionist ist denkbar einfach - es gibt zwei Schritte zu
 
 ## 1. Einstellungen
 
-Wie bereits im Abschnitt [Konfiguration](Konfiguration) im Detail erläutert, muss minimal der IMAP-Server, der SMTP-Server und der eMail-Accounnt (d.h. die verwendete eMail-Adresse) angegben werden. Alle anderen Einstellungen können mit den Default-Einstellungen übernommen werden erstmal und immer noch nachträglich angepasst werden, wenn notwendig.
+Wie bereits im Abschnitt [Konfiguration](Konfiguration) im Detail erläutert, muss minimal der IMAP-Server, der SMTP-Server und der eMail-Accounnt (d.h. die verwendete eMail-Adresse) angegeben werden. Alle anderen Einstellungen können mit den Default-Einstellungen übernommen werden erstmal und immer noch nachträglich angepasst werden, wenn notwendig.
 
 Was allerdings ebenfalls **geändert werden sollte**, ist der Antworttext, der jedem Absender automatisch gesendet wird. Dazu auf den Button "Einstellungen..." klicken und am unteren Rand des sich öffnenden Dialogs dann auf den Button `Antwort-Mail (Auto-Response) konfigurieren...` als nächstes klicken.
 
