@@ -13,9 +13,9 @@ Hier finden sich Informationen zu folgenden Themen:
 - [Motivation und Hintergrund von Mail Receptionist](Motivation_und_Hintergrund)
 - [Installation und Setup](Installation_und_Setup)
 - [Konfiguration](Konfiguration)
-- Ausführen von Mail Receptionist
+- [Mail Receptionist: Nutzung und Anleitung](Nutzung_und_Anleitung)
 
 Anhang
-* Technologie
-* Datenschutz
-* Rechtliches
+* [Technologie und Funktionsweise](Technologie_und_Funktionsweise)
+* [Datenschutz](Datenschutz)
+* [Rechtliches](Rechtliches)
