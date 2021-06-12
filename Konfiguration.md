@@ -27,7 +27,7 @@ Das ist der Port für SSL/TLS-verschlüsselnden eMail-Versand, i.A. 465 (default
 
 ### login mail address
 
-Hier die eMail-Adresse eingeben, von der die Mails mit Mail Receptionist regelmäßig heruntergeladen und analysiert werden sollen. Üblicherweise kann man sich damit auch beim eMail-Account einloggen (natürlich wird zusätzlich noch das Passwort benötigt).
+Hier die eMail-Adresse des Accounts eingeben, der von Mail Receptionist regelmäßig analysiert werden soll. Üblicherweise kann man sich mit der Adresse auch beim eMail-Account einloggen (natürlich wird zusätzlich noch das Passwort benötigt, welches explizit nicht gespeichert wird von Mail Receptionist, sondern jeweils neu eingegeben werden muss!).
 
 ### check mail every .. minutes
 
