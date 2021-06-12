@@ -17,4 +17,6 @@ Folgende Schritte sind nach dem Download des [ZIP-Archivs](https://github.com/re
 2. Wechsel in das Verzeichnis `mail_receptionist`
 3. Klick auf Datei `mail_receptionist.exe`
 
+**Hinweis zum Entpacken**: Sollte Fehler beim Entpacken des ZIP-Archivs auftreten, wird empfohlen das freie Programm [7-Zip](https://www.7-zip.org/download.html) stattdessen zum Entpacken zu verwenden.
+
 Alternativ kann auch mittels Rechtsklick auf `mail_receptionst.exe` eine Desktop-Verknüpfung angelegt werden - und diese zum Starten direkt verwendet werden.
