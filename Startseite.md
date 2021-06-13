@@ -3,7 +3,7 @@ _**IMPORTANT NOTE:** This is currently a project **in German, only** - if you ar
 # Willkommen bei der Dokumentation zum Mail Receptionist (COVID-19 Ausgabe)
 
 -------
-### Letztes Update: 12.06.2021
+### Letztes Update: 13.06.2021
 -------
 
 Hier finden sich Informationen zu folgenden Themen:
