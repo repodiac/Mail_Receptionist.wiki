@@ -45,5 +45,5 @@ Im Anhang [Technologie](technologie_und_Funktionsweise) wird genauer auf die ver
 9. Gemäß den Einstellungen wird diese Mail nun in den Ordner für COVID-19 Impfanfragen verschoben und/oder mit dem definierten Filter Tag im Betreff versehen
 10. Ist die Einstellung aktiv, so wird dem Absender der Impfanfrage eine Auto-Response mit dem entsprechenden Text geschickt (per SMTP-Verbindung)
 11. Sind alle neuen (UNSEEN) Mails entsprechend abgearbeitet, endet die aktuelle Iteration; Die Verbindung zum eMail-Server wird geschlossen
-12. Es wird wieder die eingestellte Anzahl Minuten gewartet, bis die nächste Analyse bei 1. startet (dies setzt sich so lange fort, bis der Benutzer mit Klick auf Button "Anaylse STOPPEN" beendet)
+12. Es wird wieder die eingestellte Anzahl Minuten gewartet, bis die nächste Analyse bei 1. startet (dies setzt sich so lange fort, bis der Benutzer mit Klick auf Button "Analyse STOPPEN" beendet)
  
